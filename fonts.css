@@ -1,0 +1,20 @@
+@font-face {
+  font-family: "PBJournal Latin";
+  src: url("./fonts/PBJournalLatin-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PBJournal Han";
+  src: url("./fonts/PBJournalHan-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+.pbjournal {
+  font-family: "PBJournal Latin", "PBJournal Han", serif;
+  font-weight: 400;
+  font-synthesis: none;
+  line-height: 1.65;
+}
