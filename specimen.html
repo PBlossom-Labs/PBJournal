@@ -10,13 +10,13 @@
 body{margin:0 auto;padding:6vh 6vw;max-width:820px;font:15px/1.6 system-ui;color:var(--ink);background:var(--paper)}
 header,label{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}header{justify-content:space-between}
 input{accent-color:var(--accent);min-height:40px;width:110px}
-h1{font:400 clamp(32px,5vw,48px) "PBJournal Latin",serif;margin:0}
+h1{margin:0}h1 img{display:block;width:clamp(172px,24vw,224px);height:auto}
 span{color:var(--accent)}
 p{margin-top:2.5rem}
 textarea{resize:none;width:100%;box-sizing:border-box;display:block;margin:1em 0;padding:1em 0;height:55vh;min-height:290px;background:none;color:inherit;border:0;border-block:1px solid currentColor;font-size:30px;border-radius:0}
 textarea:focus-visible{outline:2px solid var(--accent);outline-offset:6px}
 </style>
-<header><h1><span>PB</span>Journal</h1><label>字号 / Size <input type="range" min="16" max="72" value="30"><output>30</output></label></header>
+<header><h1><picture><source media="(prefers-color-scheme: dark)" srcset="images/wordmark-dark.png"><img src="images/wordmark.png" alt="PBJournal"></picture></h1><label>字号 / Size <input type="range" min="16" max="72" value="30"><output>30</output></label></header>
 <p>写几句话，看看自己的字。<br><span lang="en">Try a sentence of your own.</span></p>
 <textarea class="pbjournal" aria-label="试写 / Type here" spellcheck="false">船还在江心，岸上已经有了许多种明天。
 

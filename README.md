@@ -2,8 +2,6 @@
 
 ![PBJournal Han 与 Latin 手写字样。一江明月，千里人心。](images/river.png)
 
-# PBJournal
-
 一套从一篇文章里长出来的中英文手写字体。
 
 [《在答案到来以前》](https://about.pblossom.art/journal/PBJ-RIVER/)的开头，船还在江心。岸上有人等一船新米，有人等一位故人。

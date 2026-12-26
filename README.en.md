@@ -2,8 +2,6 @@
 
 ![PBJournal Han and Latin specimen. One moon over a thousand miles of river.](images/river.png)
 
-# PBJournal
-
 Two handwritten typefaces for reading and writing in Chinese and English.
 
 The first line of [Before the Answer Comes](https://about.pblossom.art/journal/PBJ-RIVER/en.html) follows a boat across a river. On the bank, everyone is waiting for someone or something different. We wanted the words to feel as personal as a letter, even after a page or two of reading.
