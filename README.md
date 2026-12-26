@@ -1,6 +1,6 @@
 [English](README.en.md)　·　[下载字体](https://github.com/PBlossom-Labs/PBJournal/releases/latest/download/PBJournal.zip)　·　[网页使用](#网页使用)　·　[许可](#许可)
 
-![PBJournal Han 与 Latin 手写字样。一江明月，千里人心。](images/river.png)
+![PBJournal Han 与 Latin 手写字样。一江明月，千里人心。](images/pbjournal.png)
 
 一套从一篇文章里长出来的中英文手写字体。
 

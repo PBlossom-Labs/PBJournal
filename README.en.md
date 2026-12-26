@@ -1,6 +1,6 @@
 [中文](README.md) · [Download fonts](https://github.com/PBlossom-Labs/PBJournal/releases/latest/download/PBJournal.zip) · [Web use](#web-use) · [License](#license)
 
-![PBJournal Han and Latin specimen. One moon over a thousand miles of river.](images/river.png)
+![PBJournal Han and Latin specimen. One moon over a thousand miles of river.](images/pbjournal.png)
 
 Two handwritten typefaces for reading and writing in Chinese and English.
 
