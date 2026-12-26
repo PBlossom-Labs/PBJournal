@@ -8,10 +8,13 @@ Two handwritten typefaces for reading and writing in Chinese and English.
 
 The first line of [Before the Answer Comes](https://about.pblossom.art/journal/PBJ-RIVER/en.html) follows a boat across a river. On the bank, everyone is waiting for someone or something different. We wanted the words to feel as personal as a letter, even after a page or two of reading.
 
-| Family | Coverage | Files |
-| --- | --- | --- |
-| **PBJournal Han** | All 8,105 characters in China’s Table of General Standard Chinese Characters, plus Chinese punctuation | [Desktop TTF](fonts/PBJournalHan-Regular.ttf) · [Web WOFF2](fonts/PBJournalHan-Regular.woff2) |
-| **PBJournal Latin** | 551 characters, including accented letters, Pinyin with tone marks, numerals and symbols | [Desktop TTF](fonts/PBJournalLatin-Regular.ttf) · [Web WOFF2](fonts/PBJournalLatin-Regular.woff2) |
+**PBJournal Han**　[TTF](fonts/PBJournalHan-Regular.ttf) · [WOFF2](fonts/PBJournalHan-Regular.woff2)
+
+All 8,105 characters in China’s Table of General Standard Chinese Characters, plus Chinese punctuation.
+
+**PBJournal Latin**　[TTF](fonts/PBJournalLatin-Regular.ttf) · [WOFF2](fonts/PBJournalLatin-Regular.woff2)
+
+551 characters, including accented letters, Pinyin with tone marks, numerals and symbols.
 
 ## Try your own words
 

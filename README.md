@@ -10,10 +10,13 @@
 
 我们想把手写时的轻重、转折和一点不齐整留在纸上，也希望你读到下一行时，眼睛不用费力。于是有了这两款可以一起用的字体。
 
-| 字体 | 字符范围 | 下载 |
-| --- | --- | --- |
-| **PBJournal Han** | 《通用规范汉字表》全部 8,105 字及中文标点 | [桌面 TTF](fonts/PBJournalHan-Regular.ttf) · [网页 WOFF2](fonts/PBJournalHan-Regular.woff2) |
-| **PBJournal Latin** | 551 个字符，含拉丁字母、数字、带声调的拼音及常用符号 | [桌面 TTF](fonts/PBJournalLatin-Regular.ttf) · [网页 WOFF2](fonts/PBJournalLatin-Regular.woff2) |
+**PBJournal Han**　[TTF](fonts/PBJournalHan-Regular.ttf) · [WOFF2](fonts/PBJournalHan-Regular.woff2)
+
+《通用规范汉字表》全部 8,105 字及中文标点。
+
+**PBJournal Latin**　[TTF](fonts/PBJournalLatin-Regular.ttf) · [WOFF2](fonts/PBJournalLatin-Regular.woff2)
+
+551 个字符，含拉丁字母、数字、带声调的拼音及常用符号。
 
 ## 写几句话
 
